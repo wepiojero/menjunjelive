@@ -1,8 +1,8 @@
 {
   "versionCode": 4,
   "versionName": "4",
-  "apkUrl": "https://github.com/wepiojero/menjunjelive/releases/download/v4/MenjunjeLive-v4.apk",
-  "apk_url": "https://github.com/wepiojero/menjunjelive/releases/download/v4/MenjunjeLive-v4.apk",
+  "apkUrl": "https://github.com/wepiojero/menjunjelive/releases/download/v4.0/MenjunjeLive-v4.apk",
+  "apk_url": "https://github.com/wepiojero/menjunjelive/releases/download/v4.0/MenjunjeLive-v4.apk",
   "sha256": "3be3997fe038388ed4f288eb200bea649d19af48bd09d946f07e821c26ee17b0",
   "notes": "Probando el update, a ver si funciona.",
   "changelog": "Probando el update, a ver si funciona."
