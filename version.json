@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "7",
-  "apkUrl": "https://github.com/wepiojero/menjunjelive/releases/download/v7/MenjunjeLive-v7.apk",
-  "apk_url": "https://github.com/wepiojero/menjunjelive/releases/download/v7/MenjunjeLive-v7.apk",
-  "sha256": "7fc1832104a3799c7755f807dd9dc9b0a46083a1e957d6d6d573085fc0335fea",
-  "notes": "Bueno mai! llega update, veremos, a mi me anduvo en el tele, medio trabado al principio pero despues funciona. pa zafar va, vere si lo mejoro jeje.",
-  "changelog": "Bueno mai! llega update, veremos, a mi me anduvo en el tele, medio trabado al principio pero despues funciona. pa zafar va, vere si lo mejoro jeje."
+  "versionCode": 12,
+  "versionName": "3.2.4",
+  "apkUrl": "https://github.com/wepiojero/menjunjelive/releases/download/v3.2.4/MenjunjeLive-v3.2.4.apk",
+  "apk_url": "https://github.com/wepiojero/menjunjelive/releases/download/v3.2.4/MenjunjeLive-v3.2.4.apk",
+  "sha256": "af0c1616ccdff41dacfae92575898daa82ed6ed9fd498fe5a5caf27cd6d0a5e4",
+  "notes": "Hola mamuna bella! feliz jueve cabalanguero! bueno, te cuento, tengo mas de 250 archivos en los que intente que vuelva a funcionar como antes y no lo logre, pero llegue a esta \"solucion\" probar las funetes que andan de modo automatico y dejar esas, algunos canales no estaran, pero muchos si, de nuevo, es peor que antes pero mejor que nada jaja. Te adoro!\nNovedades de esta actualización\n\nProbar fuentes: busca la fuente que funciona en cada canal de la sección y oculta los que no responden. Vuelve a revisarlos cada vez que lo usas.\nFuente principal: en pantalla grande, mantén OK para dejar tu fuente favorita como principal.\nVista previa más rápida al cambiar de canal y al volver a uno ya visto.\nNuevo botón de \"Probar fuentes\", más visible, debajo del título de la sección.",
+  "changelog": "Hola mamuna bella! feliz jueve cabalanguero! bueno, te cuento, tengo mas de 250 archivos en los que intente que vuelva a funcionar como antes y no lo logre, pero llegue a esta \"solucion\" probar las funetes que andan de modo automatico y dejar esas, algunos canales no estaran, pero muchos si, de nuevo, es peor que antes pero mejor que nada jaja. Te adoro!\nNovedades de esta actualización\n\nProbar fuentes: busca la fuente que funciona en cada canal de la sección y oculta los que no responden. Vuelve a revisarlos cada vez que lo usas.\nFuente principal: en pantalla grande, mantén OK para dejar tu fuente favorita como principal.\nVista previa más rápida al cambiar de canal y al volver a uno ya visto.\nNuevo botón de \"Probar fuentes\", más visible, debajo del título de la sección."
 }
