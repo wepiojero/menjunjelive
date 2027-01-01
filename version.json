@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "3.2.4",
-  "apkUrl": "https://github.com/wepiojero/menjunjelive/releases/download/v3.2.4/MenjunjeLive-v3.2.4.apk",
-  "apk_url": "https://github.com/wepiojero/menjunjelive/releases/download/v3.2.4/MenjunjeLive-v3.2.4.apk",
-  "sha256": "af0c1616ccdff41dacfae92575898daa82ed6ed9fd498fe5a5caf27cd6d0a5e4",
-  "notes": "Hola mamuna bella! feliz jueve cabalanguero! bueno, te cuento, tengo mas de 250 archivos en los que intente que vuelva a funcionar como antes y no lo logre, pero llegue a esta \"solucion\" probar las funetes que andan de modo automatico y dejar esas, algunos canales no estaran, pero muchos si, de nuevo, es peor que antes pero mejor que nada jaja. Te adoro!\nNovedades de esta actualización\n\nProbar fuentes: busca la fuente que funciona en cada canal de la sección y oculta los que no responden. Vuelve a revisarlos cada vez que lo usas.\nFuente principal: en pantalla grande, mantén OK para dejar tu fuente favorita como principal.\nVista previa más rápida al cambiar de canal y al volver a uno ya visto.\nNuevo botón de \"Probar fuentes\", más visible, debajo del título de la sección.",
-  "changelog": "Hola mamuna bella! feliz jueve cabalanguero! bueno, te cuento, tengo mas de 250 archivos en los que intente que vuelva a funcionar como antes y no lo logre, pero llegue a esta \"solucion\" probar las funetes que andan de modo automatico y dejar esas, algunos canales no estaran, pero muchos si, de nuevo, es peor que antes pero mejor que nada jaja. Te adoro!\nNovedades de esta actualización\n\nProbar fuentes: busca la fuente que funciona en cada canal de la sección y oculta los que no responden. Vuelve a revisarlos cada vez que lo usas.\nFuente principal: en pantalla grande, mantén OK para dejar tu fuente favorita como principal.\nVista previa más rápida al cambiar de canal y al volver a uno ya visto.\nNuevo botón de \"Probar fuentes\", más visible, debajo del título de la sección."
+  "versionCode": 13,
+  "versionName": "3.2.5",
+  "apkUrl": "https://github.com/wepiojero/menjunjelive/releases/download/v3.2.5/MenjunjeLive-v3.2.5.apk",
+  "apk_url": "https://github.com/wepiojero/menjunjelive/releases/download/v3.2.5/MenjunjeLive-v3.2.5.apk",
+  "sha256": "743abc4b3bcb755ecb10a86c67c9bc6ff5c796dbb2459e4757bb53a05e186f0a",
+  "notes": "Hola Mamuna! un update chiquito que no cambia nada, osea, si jaja, para poder recuperar los canales que borro el \"probar fuentes\", ahora que vimos que varios canales sin funcionan con otras fuentes y esa opcion los borraba ejej. Solo eso. te adoro mamuna!",
+  "changelog": "Hola Mamuna! un update chiquito que no cambia nada, osea, si jaja, para poder recuperar los canales que borro el \"probar fuentes\", ahora que vimos que varios canales sin funcionan con otras fuentes y esa opcion los borraba ejej. Solo eso. te adoro mamuna!"
 }
